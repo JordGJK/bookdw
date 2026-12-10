@@ -1,0 +1,1897 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ONIXMessage release="3.0">
+  <Header>
+    <SentDateTime>20260105T0900</SentDateTime>
+    <Sender>Асоціація видавців (агрегований каталог)</Sender>
+  </Header>
+  <Publishers>
+    <Publisher code="PUB01" city="Львів">Видавництво «Світанок»</Publisher>
+    <Publisher code="PUB02" city="Київ">Видавничий дім «Криниця»</Publisher>
+    <Publisher code="PUB03" city="Тернопіль">Видавництво «Терен»</Publisher>
+    <Publisher code="PUB04" city="Харків">Видавництво «Літопис-Нова»</Publisher>
+    <Publisher code="PUB05" city="Дніпро">Видавництво «Дніпрова хвиля»</Publisher>
+    <Publisher code="PUB06" city="Київ">Видавництво «Лелека»</Publisher>
+    <Publisher code="PUB07" city="Одеса">Видавництво «Причорномор'я»</Publisher>
+    <Publisher code="PUB08" city="Вінниця">Видавництво «Полиця»</Publisher>
+  </Publishers>
+  <Contributors>
+    <Contributor code="AU001" country="Україна">Тарас Романюк</Contributor>
+    <Contributor code="AU002" country="Польща">Галина Марченко</Contributor>
+    <Contributor code="AU003" country="Польща">Тарас Савчук</Contributor>
+    <Contributor code="AU004" country="Україна">Олег Яремчук</Contributor>
+    <Contributor code="AU005" country="Україна">Катерина Яремчук</Contributor>
+    <Contributor code="AU006" country="Україна">Роман Козак</Contributor>
+    <Contributor code="AU007" country="Україна">Олена Литвин</Contributor>
+    <Contributor code="AU008" country="Україна">Дмитро Мельник</Contributor>
+    <Contributor code="AU009" country="Україна">Роман Іваницька</Contributor>
+    <Contributor code="AU010" country="Україна">Юлія Гнатюк</Contributor>
+    <Contributor code="AU011" country="Польща">Василь Дорошенко</Contributor>
+    <Contributor code="AU012" country="Україна">Ірина Федорів</Contributor>
+    <Contributor code="AU013" country="Україна">Ярослав Яремчук</Contributor>
+    <Contributor code="AU014" country="Польща">Софія Шевчук</Contributor>
+    <Contributor code="AU015" country="Україна">Катерина Лисенко</Contributor>
+    <Contributor code="AU016" country="Україна">Василь Петрук</Contributor>
+    <Contributor code="AU017" country="Польща">Ірина Дорошенко</Contributor>
+    <Contributor code="AU018" country="Польща">Ярослав Стельмах</Contributor>
+    <Contributor code="AU019" country="Україна">Максим Гуменюк</Contributor>
+    <Contributor code="AU020" country="Україна">Олег Стельмах</Contributor>
+    <Contributor code="AU021" country="Україна">Галина Гнатюк</Contributor>
+    <Contributor code="AU022" country="Україна">Катерина Стельмах</Contributor>
+    <Contributor code="AU023" country="Україна">Олена Козак</Contributor>
+    <Contributor code="AU024" country="Польща">Марія Бондар</Contributor>
+    <Contributor code="AU025" country="Україна">Галина Іваницька</Contributor>
+    <Contributor code="AU026" country="Україна">Олег Вербицька</Contributor>
+    <Contributor code="AU027" country="Україна">Роман Савчук</Contributor>
+    <Contributor code="AU028" country="Україна">Тарас Марченко</Contributor>
+    <Contributor code="AU029" country="Польща">Роман Остапчук</Contributor>
+    <Contributor code="AU030" country="Україна">Ярослав Гнатюк</Contributor>
+    <Contributor code="AU031" country="Україна">Дмитро Яремчук</Contributor>
+    <Contributor code="AU032" country="Україна">Галина Остапчук</Contributor>
+    <Contributor code="AU033" country="Україна">Юлія Вербицька</Contributor>
+    <Contributor code="AU034" country="Україна">Оксана Коваленко</Contributor>
+    <Contributor code="AU035" country="Україна">Олег Захарчук</Contributor>
+    <Contributor code="AU036" country="Польща">Роман Петрук</Contributor>
+    <Contributor code="AU037" country="Україна">Оксана Остапчук</Contributor>
+    <Contributor code="AU038" country="Україна">Галина Стельмах</Contributor>
+    <Contributor code="AU039" country="Польща">Ярослав Іваницька</Contributor>
+    <Contributor code="AU040" country="Україна">Дмитро Романюк</Contributor>
+    <Contributor code="AU041" country="Україна">Тарас Захарчук</Contributor>
+    <Contributor code="AU042" country="Польща">Софія Кравець</Contributor>
+    <Contributor code="AU043" country="Україна">Роман Ткачук</Contributor>
+    <Contributor code="AU044" country="Україна">Тарас Олійник</Contributor>
+    <Contributor code="AU045" country="Україна">Максим Шевчук</Contributor>
+    <Contributor code="AU046" country="Україна">Олена Ткачук</Contributor>
+  </Contributors>
+  <Product>
+    <RecordReference>PUB02-52056</RecordReference>
+    <ISBN13>9786178452056</ISBN13>
+    <Title>Таємниця для початківців</Title>
+    <ContributorRef sequence="1" role="A01">AU037</ContributorRef>
+    <Subject category="Художня література">Поезія</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20250429</PublishingDate>
+    <PageCount>167</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-04-29">250.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB04-41620</RecordReference>
+    <ISBN13>9786179841620</ISBN13>
+    <Title>Ключ кам'яного серця</Title>
+    <ContributorRef sequence="1" role="A01">AU038</ContributorRef>
+    <Subject category="Нехудожня література">Бізнес</Subject>
+    <PublisherRef>PUB04</PublisherRef>
+    <PublishingDate>20240318</PublishingDate>
+    <PageCount>542</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-03-18">500.00</Price>
+      <Price currency="UAH" valid_from="2025-01-01">550.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-01619</RecordReference>
+    <ISBN13>9786173601619</ISBN13>
+    <Title>Пам'ять Карпат</Title>
+    <ContributorRef sequence="1" role="A01">AU023</ContributorRef>
+    <Subject category="Дитяча література">Пізнавальні книги</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20230820</PublishingDate>
+    <PageCount>235</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-08-20">360.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-51771</RecordReference>
+    <ISBN13>9786174751771</ISBN13>
+    <Title>Мистецтво старого маяка</Title>
+    <ContributorRef sequence="1" role="A01">AU040</ContributorRef>
+    <Subject category="Художня література">Сучасна проза</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20250207</PublishingDate>
+    <PageCount>131</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-02-07">210.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB04-93183</RecordReference>
+    <ISBN13>9786175793183</ISBN13>
+    <Title>Сад кам'яного серця</Title>
+    <ContributorRef sequence="1" role="A01">AU003</ContributorRef>
+    <Subject category="Нехудожня література">Психологія</Subject>
+    <PublisherRef>PUB04</PublisherRef>
+    <PublishingDate>20231007</PublishingDate>
+    <PageCount>224</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-10-07">240.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-02835</RecordReference>
+    <ISBN13>9786173702835</ISBN13>
+    <Title>Місто північного неба</Title>
+    <ContributorRef sequence="1" role="A01">AU009</ContributorRef>
+    <Subject category="Художня література">Сучасна проза</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20241125</PublishingDate>
+    <PageCount>542</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-11-25">520.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-42522</RecordReference>
+    <ISBN13>9786171642522</ISBN13>
+    <Title>Сад північного неба</Title>
+    <ContributorRef sequence="1" role="A01">AU030</ContributorRef>
+    <Subject category="Дитяча література">Пізнавальні книги</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20240626</PublishingDate>
+    <PageCount>406</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-06-26">400.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-88413</RecordReference>
+    <ISBN13>9786177188413</ISBN13>
+    <Title>Ключ Карпат</Title>
+    <ContributorRef sequence="1" role="A01">AU015</ContributorRef>
+    <Subject category="Художня література">Історичний роман</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20250518</PublishingDate>
+    <PageCount>615</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-05-18">580.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-52580</RecordReference>
+    <ISBN13>9786172052580</ISBN13>
+    <Title>Тіні забутих імен</Title>
+    <ContributorRef sequence="1" role="A01">AU035</ContributorRef>
+    <Subject category="Дитяча література">Підліткова проза</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20250313</PublishingDate>
+    <PageCount>388</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-03-13">440.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-49483</RecordReference>
+    <ISBN13>9786173949483</ISBN13>
+    <Title>Місто без повернення</Title>
+    <ContributorRef sequence="1" role="A01">AU007</ContributorRef>
+    <Subject category="Нехудожня література">Психологія</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20241222</PublishingDate>
+    <PageCount>301</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-12-22">380.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-18549</RecordReference>
+    <ISBN13>9786175218549</ISBN13>
+    <Title>Карта без повернення</Title>
+    <ContributorRef sequence="1" role="A01">AU005</ContributorRef>
+    <Subject category="Дитяча література">Пізнавальні книги</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20240816</PublishingDate>
+    <PageCount>348</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-08-16">420.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-00130</RecordReference>
+    <ISBN13>9786174600130</ISBN13>
+    <Title>Пам'ять впевненості</Title>
+    <ContributorRef sequence="1" role="A01">AU020</ContributorRef>
+    <Subject category="Художня література">Фентезі</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20240823</PublishingDate>
+    <PageCount>323</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-08-23">470.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-65934</RecordReference>
+    <ISBN13>9786179065934</ISBN13>
+    <Title>Шлях без повернення</Title>
+    <ContributorRef sequence="1" role="A01">AU030</ContributorRef>
+    <Subject category="Нехудожня література">Історія</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20230628</PublishingDate>
+    <PageCount>453</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-06-28">480.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-45063</RecordReference>
+    <ISBN13>9786174645063</ISBN13>
+    <Title>Сни без повернення</Title>
+    <ContributorRef sequence="1" role="A01">AU019</ContributorRef>
+    <Subject category="Нехудожня література">Історія</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20250313</PublishingDate>
+    <PageCount>567</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-03-13">490.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-90859</RecordReference>
+    <ISBN13>9786176590859</ISBN13>
+    <Title>Сила довгої зими</Title>
+    <ContributorRef sequence="1" role="A01">AU036</ContributorRef>
+    <Subject category="Нехудожня література">Науково-популярна</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20240316</PublishingDate>
+    <PageCount>97</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-03-16">180.00</Price>
+      <Price currency="UAH" valid_from="2025-03-01">200.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-40693</RecordReference>
+    <ISBN13>9786175940693</ISBN13>
+    <Title>Світло без повернення</Title>
+    <ContributorRef sequence="1" role="A01">AU023</ContributorRef>
+    <Subject category="Художня література">Фентезі</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20240907</PublishingDate>
+    <PageCount>413</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-09-07">440.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB04-80884</RecordReference>
+    <ISBN13>9786172280884</ISBN13>
+    <Title>Сни мандрівника</Title>
+    <ContributorRef sequence="1" role="A01">AU017</ContributorRef>
+    <Subject category="Дитяча література">Пізнавальні книги</Subject>
+    <PublisherRef>PUB04</PublisherRef>
+    <PublishingDate>20250727</PublishingDate>
+    <PageCount>421</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-07-27">420.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-29127</RecordReference>
+    <ISBN13>9786174529127</ISBN13>
+    <Title>Голос змін</Title>
+    <ContributorRef sequence="1" role="A01">AU003</ContributorRef>
+    <Subject category="Художня література">Сучасна проза</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20240131</PublishingDate>
+    <PageCount>628</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-01-31">550.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-70389</RecordReference>
+    <ISBN13>9786170370389</ISBN13>
+    <Title>Карта впевненості</Title>
+    <ContributorRef sequence="1" role="A01">AU026</ContributorRef>
+    <Subject category="Нехудожня література">Історія</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20240322</PublishingDate>
+    <PageCount>71</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-03-22">230.00</Price>
+      <Price currency="UAH" valid_from="2025-09-01">250.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-57787</RecordReference>
+    <ISBN13>9786173557787</ISBN13>
+    <Title>Мистецтво змін</Title>
+    <ContributorRef sequence="1" role="A01">AU044</ContributorRef>
+    <Subject category="Нехудожня література">Бізнес</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20250623</PublishingDate>
+    <PageCount>163</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-06-23">210.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-60212</RecordReference>
+    <ISBN13>9786175860212</ISBN13>
+    <Title>Пам'ять для початківців</Title>
+    <ContributorRef sequence="1" role="A01">AU024</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU035</ContributorRef>
+    <Subject category="Художня література">Фентезі</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20230803</PublishingDate>
+    <PageCount>443</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-08-03">470.00</Price>
+      <Price currency="UAH" valid_from="2025-01-01">560.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-49063</RecordReference>
+    <ISBN13>9786173949063</ISBN13>
+    <Title>Карта кам'яного серця</Title>
+    <ContributorRef sequence="1" role="A01">AU035</ContributorRef>
+    <Subject category="Нехудожня література">Науково-популярна</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20241004</PublishingDate>
+    <PageCount>486</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-10-04">420.00</Price>
+      <Price currency="UAH" valid_from="2025-03-01">500.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-09320</RecordReference>
+    <ISBN13>9786174409320</ISBN13>
+    <Title>Сад без повернення</Title>
+    <ContributorRef sequence="1" role="A01">AU019</ContributorRef>
+    <Subject category="Художня література">Детектив</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20230928</PublishingDate>
+    <PageCount>505</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-09-28">400.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-76581</RecordReference>
+    <ISBN13>9786170976581</ISBN13>
+    <Title>Пам'ять великого міста</Title>
+    <ContributorRef sequence="1" role="A01">AU034</ContributorRef>
+    <Subject category="Художня література">Фентезі</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20241028</PublishingDate>
+    <PageCount>608</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-10-28">540.00</Price>
+      <Price currency="UAH" valid_from="2025-08-01">590.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-05156</RecordReference>
+    <ISBN13>9786171805156</ISBN13>
+    <Title>Тіні північного неба</Title>
+    <ContributorRef sequence="1" role="A01">AU014</ContributorRef>
+    <Subject category="Дитяча література">Казки</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20250402</PublishingDate>
+    <PageCount>137</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-04-02">300.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-49415</RecordReference>
+    <ISBN13>9786171649415</ISBN13>
+    <Title>Голос без повернення</Title>
+    <ContributorRef sequence="1" role="A01">AU031</ContributorRef>
+    <Subject category="Дитяча література">Казки</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20240828</PublishingDate>
+    <PageCount>306</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-08-28">380.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB04-51116</RecordReference>
+    <ISBN13>9786177951116</ISBN13>
+    <Title>Ключ без повернення</Title>
+    <ContributorRef sequence="1" role="A01">AU020</ContributorRef>
+    <Subject category="Нехудожня література">Бізнес</Subject>
+    <PublisherRef>PUB04</PublisherRef>
+    <PublishingDate>20250129</PublishingDate>
+    <PageCount>268</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-01-29">270.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-57652</RecordReference>
+    <ISBN13>9786178557652</ISBN13>
+    <Title>Карта змін</Title>
+    <ContributorRef sequence="1" role="A01">AU013</ContributorRef>
+    <Subject category="Художня література">Фентезі</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20241125</PublishingDate>
+    <PageCount>230</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-11-25">270.00</Price>
+      <Price currency="UAH" valid_from="2025-03-01">320.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-32792</RecordReference>
+    <ISBN13>9786179632792</ISBN13>
+    <Title>Вітер змін</Title>
+    <ContributorRef sequence="1" role="A01">AU028</ContributorRef>
+    <Subject category="Навчальна література">Довідники</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20250629</PublishingDate>
+    <PageCount>466</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-06-29">440.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-52817</RecordReference>
+    <ISBN13>9786174352817</ISBN13>
+    <Title>Шлях впевненості</Title>
+    <ContributorRef sequence="1" role="A01">AU019</ContributorRef>
+    <Subject category="Художня література">Історичний роман</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20241115</PublishingDate>
+    <PageCount>471</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-11-15">420.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-17887</RecordReference>
+    <ISBN13>9786176517887</ISBN13>
+    <Title>Вітер мандрівника</Title>
+    <ContributorRef sequence="1" role="A01">AU028</ContributorRef>
+    <Subject category="Дитяча література">Пізнавальні книги</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20241008</PublishingDate>
+    <PageCount>412</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-10-08">430.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-84253</RecordReference>
+    <ISBN13>9786170484253</ISBN13>
+    <Title>Мистецтво впевненості</Title>
+    <ContributorRef sequence="1" role="A01">AU042</ContributorRef>
+    <Subject category="Художня література">Сучасна проза</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20250730</PublishingDate>
+    <PageCount>203</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-07-30">200.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-14505</RecordReference>
+    <ISBN13>9786170314505</ISBN13>
+    <Title>Сни власного шляху</Title>
+    <ContributorRef sequence="1" role="A01">AU030</ContributorRef>
+    <Subject category="Навчальна література">Довідники</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20250215</PublishingDate>
+    <PageCount>217</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-02-15">270.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB04-53735</RecordReference>
+    <ISBN13>9786171253735</ISBN13>
+    <Title>Карта великого міста</Title>
+    <ContributorRef sequence="1" role="A01">AU044</ContributorRef>
+    <Subject category="Художня література">Детектив</Subject>
+    <PublisherRef>PUB04</PublisherRef>
+    <PublishingDate>20231213</PublishingDate>
+    <PageCount>453</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-12-13">460.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-21042</RecordReference>
+    <ISBN13>9786179821042</ISBN13>
+    <Title>Сад довгої зими</Title>
+    <ContributorRef sequence="1" role="A01">AU003</ContributorRef>
+    <Subject category="Художня література">Детектив</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20230914</PublishingDate>
+    <PageCount>169</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-09-14">240.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-75407</RecordReference>
+    <ISBN13>9786177475407</ISBN13>
+    <Title>Сад змін</Title>
+    <ContributorRef sequence="1" role="A01">AU009</ContributorRef>
+    <Subject category="Дитяча література">Підліткова проза</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20231215</PublishingDate>
+    <PageCount>341</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-12-15">340.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-54863</RecordReference>
+    <ISBN13>9786177354863</ISBN13>
+    <Title>Тіні власного шляху</Title>
+    <ContributorRef sequence="1" role="A01">AU014</ContributorRef>
+    <Subject category="Навчальна література">Підручники</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20240914</PublishingDate>
+    <PageCount>81</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-09-14">270.00</Price>
+      <Price currency="UAH" valid_from="2025-05-01">300.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-47913</RecordReference>
+    <ISBN13>9786178847913</ISBN13>
+    <Title>Світло Карпат</Title>
+    <ContributorRef sequence="1" role="A01">AU034</ContributorRef>
+    <Subject category="Навчальна література">Довідники</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20240301</PublishingDate>
+    <PageCount>323</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-03-01">350.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-48864</RecordReference>
+    <ISBN13>9786178248864</ISBN13>
+    <Title>Сила власного шляху</Title>
+    <ContributorRef sequence="1" role="A01">AU039</ContributorRef>
+    <Subject category="Дитяча література">Казки</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20250511</PublishingDate>
+    <PageCount>555</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-05-11">520.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB04-28349</RecordReference>
+    <ISBN13>9786178828349</ISBN13>
+    <Title>Місто старого маяка</Title>
+    <ContributorRef sequence="1" role="A01">AU009</ContributorRef>
+    <Subject category="Дитяча література">Підліткова проза</Subject>
+    <PublisherRef>PUB04</PublisherRef>
+    <PublishingDate>20250109</PublishingDate>
+    <PageCount>167</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-01-09">260.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-98222</RecordReference>
+    <ISBN13>9786173298222</ISBN13>
+    <Title>Сила великого міста</Title>
+    <ContributorRef sequence="1" role="A01">AU043</ContributorRef>
+    <Subject category="Нехудожня література">Історія</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20250323</PublishingDate>
+    <PageCount>425</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-03-23">490.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-52720</RecordReference>
+    <ISBN13>9786174852720</ISBN13>
+    <Title>Світло над Дністром</Title>
+    <ContributorRef sequence="1" role="A01">AU045</ContributorRef>
+    <Subject category="Художня література">Історичний роман</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20240219</PublishingDate>
+    <PageCount>378</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-02-19">380.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-43858</RecordReference>
+    <ISBN13>9786178043858</ISBN13>
+    <Title>Світло північного неба</Title>
+    <ContributorRef sequence="1" role="A01">AU006</ContributorRef>
+    <Subject category="Нехудожня література">Історія</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20240722</PublishingDate>
+    <PageCount>433</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-07-22">350.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-01590</RecordReference>
+    <ISBN13>9786177001590</ISBN13>
+    <Title>Вітер Карпат</Title>
+    <ContributorRef sequence="1" role="A01">AU022</ContributorRef>
+    <Subject category="Художня література">Фентезі</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20231117</PublishingDate>
+    <PageCount>567</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-11-17">530.00</Price>
+      <Price currency="UAH" valid_from="2025-05-01">580.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-37359</RecordReference>
+    <ISBN13>9786172337359</ISBN13>
+    <Title>Місто забутих імен</Title>
+    <ContributorRef sequence="1" role="A01">AU035</ContributorRef>
+    <Subject category="Дитяча література">Пізнавальні книги</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20240430</PublishingDate>
+    <PageCount>186</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-04-30">320.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-97131</RecordReference>
+    <ISBN13>9786177897131</ISBN13>
+    <Title>Сни Карпат</Title>
+    <ContributorRef sequence="1" role="A01">AU008</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU006</ContributorRef>
+    <Subject category="Дитяча література">Підліткова проза</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20240102</PublishingDate>
+    <PageCount>466</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-01-02">470.00</Price>
+      <Price currency="UAH" valid_from="2025-09-01">520.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-82446</RecordReference>
+    <ISBN13>9786176082446</ISBN13>
+    <Title>Мистецтво північного неба</Title>
+    <ContributorRef sequence="1" role="A01">AU026</ContributorRef>
+    <Subject category="Художня література">Детектив</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20240612</PublishingDate>
+    <PageCount>402</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-06-12">420.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-35763</RecordReference>
+    <ISBN13>9786172835763</ISBN13>
+    <Title>Вітер тихих вулиць</Title>
+    <ContributorRef sequence="1" role="A01">AU041</ContributorRef>
+    <Subject category="Навчальна література">Довідники</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20241104</PublishingDate>
+    <PageCount>596</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-11-04">550.00</Price>
+      <Price currency="UAH" valid_from="2025-09-01">630.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-88817</RecordReference>
+    <ISBN13>9786177588817</ISBN13>
+    <Title>Світло впевненості</Title>
+    <ContributorRef sequence="1" role="A01">AU019</ContributorRef>
+    <Subject category="Навчальна література">Підручники</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20230826</PublishingDate>
+    <PageCount>626</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-08-26">480.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-69793</RecordReference>
+    <ISBN13>9786179169793</ISBN13>
+    <Title>Світло забутих імен</Title>
+    <ContributorRef sequence="1" role="A01">AU035</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU002</ContributorRef>
+    <Subject category="Нехудожня література">Психологія</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20231114</PublishingDate>
+    <PageCount>536</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-11-14">470.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-84005</RecordReference>
+    <ISBN13>9786171284005</ISBN13>
+    <Title>Голос впевненості</Title>
+    <ContributorRef sequence="1" role="A01">AU039</ContributorRef>
+    <Subject category="Художня література">Фентезі</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20240707</PublishingDate>
+    <PageCount>234</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-07-07">260.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB04-63858</RecordReference>
+    <ISBN13>9786177363858</ISBN13>
+    <Title>Голос довгої зими</Title>
+    <ContributorRef sequence="1" role="A01">AU003</ContributorRef>
+    <Subject category="Дитяча література">Підліткова проза</Subject>
+    <PublisherRef>PUB04</PublisherRef>
+    <PublishingDate>20250227</PublishingDate>
+    <PageCount>69</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-02-27">230.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-79673</RecordReference>
+    <ISBN13>9786171979673</ISBN13>
+    <Title>Ключ змін</Title>
+    <ContributorRef sequence="1" role="A01">AU002</ContributorRef>
+    <Subject category="Нехудожня література">Психологія</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20240319</PublishingDate>
+    <PageCount>78</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-03-19">230.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-85464</RecordReference>
+    <ISBN13>9786174385464</ISBN13>
+    <Title>Ключ для початківців</Title>
+    <ContributorRef sequence="1" role="A01">AU002</ContributorRef>
+    <Subject category="Дитяча література">Пізнавальні книги</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20231210</PublishingDate>
+    <PageCount>361</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-12-10">430.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB04-11669</RecordReference>
+    <ISBN13>9786177611669</ISBN13>
+    <Title>Шлях великого міста</Title>
+    <ContributorRef sequence="1" role="A01">AU016</ContributorRef>
+    <Subject category="Навчальна література">Підручники</Subject>
+    <PublisherRef>PUB04</PublisherRef>
+    <PublishingDate>20231201</PublishingDate>
+    <PageCount>422</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-12-01">510.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-20380</RecordReference>
+    <ISBN13>9786171420380</ISBN13>
+    <Title>Місто над Дністром</Title>
+    <ContributorRef sequence="1" role="A01">AU029</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU036</ContributorRef>
+    <Subject category="Художня література">Історичний роман</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20250809</PublishingDate>
+    <PageCount>294</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-08-09">390.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-70419</RecordReference>
+    <ISBN13>9786170370419</ISBN13>
+    <Title>Світло великого міста</Title>
+    <ContributorRef sequence="1" role="A01">AU042</ContributorRef>
+    <Subject category="Нехудожня література">Науково-популярна</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20240524</PublishingDate>
+    <PageCount>516</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-05-24">440.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-18282</RecordReference>
+    <ISBN13>9786177418282</ISBN13>
+    <Title>Таємниця тихих вулиць</Title>
+    <ContributorRef sequence="1" role="A01">AU038</ContributorRef>
+    <Subject category="Художня література">Поезія</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20230614</PublishingDate>
+    <PageCount>573</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-06-14">530.00</Price>
+      <Price currency="UAH" valid_from="2025-02-01">610.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-13005</RecordReference>
+    <ISBN13>9786176713005</ISBN13>
+    <Title>Острів власного шляху</Title>
+    <ContributorRef sequence="1" role="A01">AU025</ContributorRef>
+    <Subject category="Навчальна література">Довідники</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20240720</PublishingDate>
+    <PageCount>639</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-07-20">590.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-56422</RecordReference>
+    <ISBN13>9786173856422</ISBN13>
+    <Title>Таємниця що не спить</Title>
+    <ContributorRef sequence="1" role="A01">AU006</ContributorRef>
+    <Subject category="Нехудожня література">Історія</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20230609</PublishingDate>
+    <PageCount>417</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-06-09">390.00</Price>
+      <Price currency="UAH" valid_from="2025-06-01">430.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-37258</RecordReference>
+    <ISBN13>9786179837258</ISBN13>
+    <Title>Тіні великого міста</Title>
+    <ContributorRef sequence="1" role="A01">AU032</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU036</ContributorRef>
+    <Subject category="Художня література">Детектив</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20250607</PublishingDate>
+    <PageCount>162</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-06-07">190.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-58512</RecordReference>
+    <ISBN13>9786176958512</ISBN13>
+    <Title>Шлях кам'яного серця</Title>
+    <ContributorRef sequence="1" role="A01">AU002</ContributorRef>
+    <Subject category="Художня література">Сучасна проза</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20250522</PublishingDate>
+    <PageCount>526</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-05-22">540.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-48009</RecordReference>
+    <ISBN13>9786179248009</ISBN13>
+    <Title>Шлях мандрівника</Title>
+    <ContributorRef sequence="1" role="A01">AU012</ContributorRef>
+    <Subject category="Художня література">Поезія</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20240223</PublishingDate>
+    <PageCount>304</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-02-23">360.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-11207</RecordReference>
+    <ISBN13>9786178711207</ISBN13>
+    <Title>Вітер без повернення</Title>
+    <ContributorRef sequence="1" role="A01">AU034</ContributorRef>
+    <Subject category="Художня література">Поезія</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20250202</PublishingDate>
+    <PageCount>528</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-02-02">480.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-07919</RecordReference>
+    <ISBN13>9786172607919</ISBN13>
+    <Title>Пам'ять кам'яного серця</Title>
+    <ContributorRef sequence="1" role="A01">AU015</ContributorRef>
+    <Subject category="Дитяча література">Пізнавальні книги</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20240921</PublishingDate>
+    <PageCount>471</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-09-21">530.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-44794</RecordReference>
+    <ISBN13>9786177744794</ISBN13>
+    <Title>Сила що не спить</Title>
+    <ContributorRef sequence="1" role="A01">AU031</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU019</ContributorRef>
+    <Subject category="Навчальна література">Підручники</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20240811</PublishingDate>
+    <PageCount>347</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-08-11">350.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-35217</RecordReference>
+    <ISBN13>9786174635217</ISBN13>
+    <Title>Сила північного неба</Title>
+    <ContributorRef sequence="1" role="A01">AU025</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU009</ContributorRef>
+    <Subject category="Художня література">Детектив</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20250608</PublishingDate>
+    <PageCount>328</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-06-08">400.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-57329</RecordReference>
+    <ISBN13>9786176457329</ISBN13>
+    <Title>Сила мандрівника</Title>
+    <ContributorRef sequence="1" role="A01">AU020</ContributorRef>
+    <Subject category="Художня література">Поезія</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20240724</PublishingDate>
+    <PageCount>345</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-07-24">410.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-67095</RecordReference>
+    <ISBN13>9786172767095</ISBN13>
+    <Title>Світло для початківців</Title>
+    <ContributorRef sequence="1" role="A01">AU003</ContributorRef>
+    <Subject category="Художня література">Історичний роман</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20250308</PublishingDate>
+    <PageCount>366</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-03-08">340.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-55689</RecordReference>
+    <ISBN13>9786179855689</ISBN13>
+    <Title>Сни змін</Title>
+    <ContributorRef sequence="1" role="A01">AU001</ContributorRef>
+    <Subject category="Нехудожня література">Науково-популярна</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20250408</PublishingDate>
+    <PageCount>235</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-04-08">320.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB04-01336</RecordReference>
+    <ISBN13>9786176501336</ISBN13>
+    <Title>Код великого міста</Title>
+    <ContributorRef sequence="1" role="A01">AU032</ContributorRef>
+    <Subject category="Навчальна література">Довідники</Subject>
+    <PublisherRef>PUB04</PublisherRef>
+    <PublishingDate>20240330</PublishingDate>
+    <PageCount>245</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-03-30">260.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-11134</RecordReference>
+    <ISBN13>9786170811134</ISBN13>
+    <Title>Код власного шляху</Title>
+    <ContributorRef sequence="1" role="A01">AU008</ContributorRef>
+    <Subject category="Навчальна література">Довідники</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20240210</PublishingDate>
+    <PageCount>525</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-02-10">500.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-15270</RecordReference>
+    <ISBN13>9786170115270</ISBN13>
+    <Title>Вітер великого міста</Title>
+    <ContributorRef sequence="1" role="A01">AU007</ContributorRef>
+    <Subject category="Нехудожня література">Історія</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20250409</PublishingDate>
+    <PageCount>295</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-04-09">390.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-32779</RecordReference>
+    <ISBN13>9786171532779</ISBN13>
+    <Title>Шлях для початківців</Title>
+    <ContributorRef sequence="1" role="A01">AU036</ContributorRef>
+    <Subject category="Навчальна література">Довідники</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20250708</PublishingDate>
+    <PageCount>289</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-07-08">360.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-70775</RecordReference>
+    <ISBN13>9786171770775</ISBN13>
+    <Title>Сни кам'яного серця</Title>
+    <ContributorRef sequence="1" role="A01">AU007</ContributorRef>
+    <Subject category="Художня література">Детектив</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20231219</PublishingDate>
+    <PageCount>490</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-12-19">480.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-15203</RecordReference>
+    <ISBN13>9786173615203</ISBN13>
+    <Title>Сад Карпат</Title>
+    <ContributorRef sequence="1" role="A01">AU039</ContributorRef>
+    <Subject category="Нехудожня література">Історія</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20231010</PublishingDate>
+    <PageCount>421</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-10-10">450.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-61999</RecordReference>
+    <ISBN13>9786175161999</ISBN13>
+    <Title>Пам'ять тихих вулиць</Title>
+    <ContributorRef sequence="1" role="A01">AU021</ContributorRef>
+    <Subject category="Навчальна література">Підручники</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20241115</PublishingDate>
+    <PageCount>301</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-11-15">330.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB03-48740</RecordReference>
+    <ISBN13>9786178948740</ISBN13>
+    <Title>Сни довгої зими</Title>
+    <ContributorRef sequence="1" role="A01">AU017</ContributorRef>
+    <Subject category="Художня література">Поезія</Subject>
+    <PublisherRef>PUB03</PublisherRef>
+    <PublishingDate>20240618</PublishingDate>
+    <PageCount>259</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-06-18">360.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-19305</RecordReference>
+    <ISBN13>9786174419305</ISBN13>
+    <Title>Місто що не спить</Title>
+    <ContributorRef sequence="1" role="A01">AU039</ContributorRef>
+    <Subject category="Художня література">Фентезі</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20240213</PublishingDate>
+    <PageCount>511</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-02-13">430.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-79616</RecordReference>
+    <ISBN13>9786176979616</ISBN13>
+    <Title>Сила впевненості</Title>
+    <ContributorRef sequence="1" role="A01">AU028</ContributorRef>
+    <Subject category="Нехудожня література">Науково-популярна</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20250516</PublishingDate>
+    <PageCount>314</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-05-16">360.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-54705</RecordReference>
+    <ISBN13>9786175654705</ISBN13>
+    <Title>Вітер впевненості</Title>
+    <ContributorRef sequence="1" role="A01">AU027</ContributorRef>
+    <Subject category="Нехудожня література">Психологія</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20240218</PublishingDate>
+    <PageCount>117</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-02-18">240.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-80150</RecordReference>
+    <ISBN13>9786174880150</ISBN13>
+    <Title>Вітер над Дністром</Title>
+    <ContributorRef sequence="1" role="A01">AU017</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU025</ContributorRef>
+    <Subject category="Нехудожня література">Психологія</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20230927</PublishingDate>
+    <PageCount>203</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-09-27">240.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-59879</RecordReference>
+    <ISBN13>9786172059879</ISBN13>
+    <Title>Тіні для початківців</Title>
+    <ContributorRef sequence="1" role="A01">AU044</ContributorRef>
+    <Subject category="Художня література">Поезія</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20231031</PublishingDate>
+    <PageCount>81</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-10-31">200.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-19604</RecordReference>
+    <ISBN13>9786171119604</ISBN13>
+    <Title>Світло довгої зими</Title>
+    <ContributorRef sequence="1" role="A01">AU029</ContributorRef>
+    <Subject category="Художня література">Фентезі</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20240522</PublishingDate>
+    <PageCount>318</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-05-22">290.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-06428</RecordReference>
+    <ISBN13>9786177306428</ISBN13>
+    <Title>Тіні довгої зими</Title>
+    <ContributorRef sequence="1" role="A01">AU041</ContributorRef>
+    <Subject category="Дитяча література">Пізнавальні книги</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20240912</PublishingDate>
+    <PageCount>152</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-09-12">290.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-77205</RecordReference>
+    <ISBN13>9786179677205</ISBN13>
+    <Title>Сад мандрівника</Title>
+    <ContributorRef sequence="1" role="A01">AU007</ContributorRef>
+    <Subject category="Нехудожня література">Науково-популярна</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20240407</PublishingDate>
+    <PageCount>101</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-04-07">230.00</Price>
+      <Price currency="UAH" valid_from="2025-05-01">260.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-35245</RecordReference>
+    <ISBN13>9786179235245</ISBN13>
+    <Title>Голос Карпат</Title>
+    <ContributorRef sequence="1" role="A01">AU007</ContributorRef>
+    <Subject category="Художня література">Поезія</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20240825</PublishingDate>
+    <PageCount>420</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-08-25">360.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-91487</RecordReference>
+    <ISBN13>9786170591487</ISBN13>
+    <Title>Код забутих імен</Title>
+    <ContributorRef sequence="1" role="A01">AU013</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU022</ContributorRef>
+    <Subject category="Дитяча література">Казки</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20240420</PublishingDate>
+    <PageCount>592</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-04-20">520.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-85227</RecordReference>
+    <ISBN13>9786173785227</ISBN13>
+    <Title>Карта забутих імен</Title>
+    <ContributorRef sequence="1" role="A01">AU013</ContributorRef>
+    <Subject category="Художня література">Історичний роман</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20241206</PublishingDate>
+    <PageCount>478</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-12-06">450.00</Price>
+      <Price currency="UAH" valid_from="2025-07-01">540.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-57199</RecordReference>
+    <ISBN13>9786173257199</ISBN13>
+    <Title>Код тихих вулиць</Title>
+    <ContributorRef sequence="1" role="A01">AU040</ContributorRef>
+    <Subject category="Нехудожня література">Психологія</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20250514</PublishingDate>
+    <PageCount>135</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-05-14">240.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-04241</RecordReference>
+    <ISBN13>9786174704241</ISBN13>
+    <Title>Пам'ять над Дністром</Title>
+    <ContributorRef sequence="1" role="A01">AU026</ContributorRef>
+    <Subject category="Нехудожня література">Бізнес</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20250616</PublishingDate>
+    <PageCount>502</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-06-16">400.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-42012</RecordReference>
+    <ISBN13>9786175442012</ISBN13>
+    <Title>Пам'ять без повернення</Title>
+    <ContributorRef sequence="1" role="A01">AU028</ContributorRef>
+    <Subject category="Художня література">Історичний роман</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20230606</PublishingDate>
+    <PageCount>122</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-06-06">260.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-47863</RecordReference>
+    <ISBN13>9786175147863</ISBN13>
+    <Title>Тіні впевненості</Title>
+    <ContributorRef sequence="1" role="A01">AU035</ContributorRef>
+    <Subject category="Художня література">Поезія</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20250623</PublishingDate>
+    <PageCount>197</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-06-23">240.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-55389</RecordReference>
+    <ISBN13>9786176055389</ISBN13>
+    <Title>Острів над Дністром</Title>
+    <ContributorRef sequence="1" role="A01">AU036</ContributorRef>
+    <Subject category="Дитяча література">Казки</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20250523</PublishingDate>
+    <PageCount>448</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-05-23">450.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-70908</RecordReference>
+    <ISBN13>9786170670908</ISBN13>
+    <Title>Мистецтво мандрівника</Title>
+    <ContributorRef sequence="1" role="A01">AU010</ContributorRef>
+    <Subject category="Нехудожня література">Бізнес</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20240601</PublishingDate>
+    <PageCount>135</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-06-01">220.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-36332</RecordReference>
+    <ISBN13>9786174136332</ISBN13>
+    <Title>Ключ мандрівника</Title>
+    <ContributorRef sequence="1" role="A01">AU014</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU030</ContributorRef>
+    <Subject category="Художня література">Детектив</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20240503</PublishingDate>
+    <PageCount>192</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-05-03">240.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-94246</RecordReference>
+    <ISBN13>9786172394246</ISBN13>
+    <Title>Тіні без повернення</Title>
+    <ContributorRef sequence="1" role="A01">AU019</ContributorRef>
+    <Subject category="Художня література">Сучасна проза</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20230815</PublishingDate>
+    <PageCount>349</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-08-15">410.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-89977</RecordReference>
+    <ISBN13>9786173989977</ISBN13>
+    <Title>Сни для початківців</Title>
+    <ContributorRef sequence="1" role="A01">AU021</ContributorRef>
+    <Subject category="Художня література">Детектив</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20231127</PublishingDate>
+    <PageCount>636</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-11-27">630.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-17239</RecordReference>
+    <ISBN13>9786174217239</ISBN13>
+    <Title>Острів впевненості</Title>
+    <ContributorRef sequence="1" role="A01">AU020</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU040</ContributorRef>
+    <Subject category="Нехудожня література">Бізнес</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20250519</PublishingDate>
+    <PageCount>183</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-05-19">260.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB08-04751</RecordReference>
+    <ISBN13>9786174104751</ISBN13>
+    <Title>Сни що не спить</Title>
+    <ContributorRef sequence="1" role="A01">AU025</ContributorRef>
+    <Subject category="Навчальна література">Довідники</Subject>
+    <PublisherRef>PUB08</PublisherRef>
+    <PublishingDate>20250604</PublishingDate>
+    <PageCount>636</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-06-04">540.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-82359</RecordReference>
+    <ISBN13>9786171082359</ISBN13>
+    <Title>Сни впевненості</Title>
+    <ContributorRef sequence="1" role="A01">AU021</ContributorRef>
+    <Subject category="Дитяча література">Пізнавальні книги</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20240615</PublishingDate>
+    <PageCount>392</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-06-15">440.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-47473</RecordReference>
+    <ISBN13>9786172947473</ISBN13>
+    <Title>Острів тихих вулиць</Title>
+    <ContributorRef sequence="1" role="A01">AU046</ContributorRef>
+    <Subject category="Нехудожня література">Психологія</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20230918</PublishingDate>
+    <PageCount>257</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-09-18">330.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-56803</RecordReference>
+    <ISBN13>9786171956803</ISBN13>
+    <Title>Таємниця кам'яного серця</Title>
+    <ContributorRef sequence="1" role="A01">AU001</ContributorRef>
+    <Subject category="Художня література">Історичний роман</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20250522</PublishingDate>
+    <PageCount>296</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-05-22">350.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-70098</RecordReference>
+    <ISBN13>9786170070098</ISBN13>
+    <Title>Таємниця над Дністром</Title>
+    <ContributorRef sequence="1" role="A01">AU029</ContributorRef>
+    <Subject category="Художня література">Сучасна проза</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20240222</PublishingDate>
+    <PageCount>506</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-02-22">470.00</Price>
+      <Price currency="UAH" valid_from="2025-08-01">560.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB04-48872</RecordReference>
+    <ISBN13>9786173048872</ISBN13>
+    <Title>Голос власного шляху</Title>
+    <ContributorRef sequence="1" role="A01">AU045</ContributorRef>
+    <Subject category="Художня література">Поезія</Subject>
+    <PublisherRef>PUB04</PublisherRef>
+    <PublishingDate>20240713</PublishingDate>
+    <PageCount>547</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-07-13">560.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-35118</RecordReference>
+    <ISBN13>9786174635118</ISBN13>
+    <Title>Шлях Карпат</Title>
+    <ContributorRef sequence="1" role="A01">AU012</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU002</ContributorRef>
+    <Subject category="Нехудожня література">Науково-популярна</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20240701</PublishingDate>
+    <PageCount>533</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-07-01">480.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-04267</RecordReference>
+    <ISBN13>9786173004267</ISBN13>
+    <Title>Острів змін</Title>
+    <ContributorRef sequence="1" role="A01">AU029</ContributorRef>
+    <Subject category="Художня література">Сучасна проза</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20241108</PublishingDate>
+    <PageCount>546</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-11-08">450.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-01261</RecordReference>
+    <ISBN13>9786179301261</ISBN13>
+    <Title>Таємниця Карпат</Title>
+    <ContributorRef sequence="1" role="A01">AU003</ContributorRef>
+    <Subject category="Дитяча література">Підліткова проза</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20250211</PublishingDate>
+    <PageCount>590</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-02-11">570.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB06-92398</RecordReference>
+    <ISBN13>9786172992398</ISBN13>
+    <Title>Вітер власного шляху</Title>
+    <ContributorRef sequence="1" role="A01">AU005</ContributorRef>
+    <Subject category="Художня література">Сучасна проза</Subject>
+    <PublisherRef>PUB06</PublisherRef>
+    <PublishingDate>20231112</PublishingDate>
+    <PageCount>265</PageCount>
+    <Format>60x90/8</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-11-12">270.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-61589</RecordReference>
+    <ISBN13>9786171861589</ISBN13>
+    <Title>Місто для початківців</Title>
+    <ContributorRef sequence="1" role="A01">AU009</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU038</ContributorRef>
+    <Subject category="Дитяча література">Підліткова проза</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20240105</PublishingDate>
+    <PageCount>399</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-01-05">450.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-48509</RecordReference>
+    <ISBN13>9786175548509</ISBN13>
+    <Title>Шлях довгої зими</Title>
+    <ContributorRef sequence="1" role="A01">AU026</ContributorRef>
+    <Subject category="Дитяча література">Підліткова проза</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20240319</PublishingDate>
+    <PageCount>285</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-03-19">400.00</Price>
+      <Price currency="UAH" valid_from="2025-07-01">460.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-26437</RecordReference>
+    <ISBN13>9786171726437</ISBN13>
+    <Title>Вітер для початківців</Title>
+    <ContributorRef sequence="1" role="A01">AU026</ContributorRef>
+    <Subject category="Художня література">Історичний роман</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20240505</PublishingDate>
+    <PageCount>245</PageCount>
+    <Format>84x108/32</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-05-05">250.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-82426</RecordReference>
+    <ISBN13>9786172082426</ISBN13>
+    <Title>Голос північного неба</Title>
+    <ContributorRef sequence="1" role="A01">AU002</ContributorRef>
+    <ContributorRef sequence="2" role="A01">AU019</ContributorRef>
+    <Subject category="Нехудожня література">Психологія</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20250131</PublishingDate>
+    <PageCount>632</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-01-31">470.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB04-50604</RecordReference>
+    <ISBN13>9786170950604</ISBN13>
+    <Title>Голос мандрівника</Title>
+    <ContributorRef sequence="1" role="A01">AU035</ContributorRef>
+    <Subject category="Художня література">Фентезі</Subject>
+    <PublisherRef>PUB04</PublisherRef>
+    <PublishingDate>20230903</PublishingDate>
+    <PageCount>316</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-09-03">340.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-13325</RecordReference>
+    <ISBN13>9786178013325</ISBN13>
+    <Title>Вітер старого маяка</Title>
+    <ContributorRef sequence="1" role="A01">AU012</ContributorRef>
+    <Subject category="Художня література">Історичний роман</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20231229</PublishingDate>
+    <PageCount>267</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-12-29">370.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-56071</RecordReference>
+    <ISBN13>9786173856071</ISBN13>
+    <Title>Світло кам'яного серця</Title>
+    <ContributorRef sequence="1" role="A01">AU002</ContributorRef>
+    <Subject category="Художня література">Детектив</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20240119</PublishingDate>
+    <PageCount>434</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-01-19">460.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB07-27464</RecordReference>
+    <ISBN13>9786174327464</ISBN13>
+    <Title>Місто мандрівника</Title>
+    <ContributorRef sequence="1" role="A01">AU021</ContributorRef>
+    <Subject category="Навчальна література">Підручники</Subject>
+    <PublisherRef>PUB07</PublisherRef>
+    <PublishingDate>20230930</PublishingDate>
+    <PageCount>498</PageCount>
+    <Format>70x100/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2023-09-30">500.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB01-37178</RecordReference>
+    <ISBN13>9786170637178</ISBN13>
+    <Title>Місто великого міста</Title>
+    <ContributorRef sequence="1" role="A01">AU042</ContributorRef>
+    <Subject category="Художня література">Детектив</Subject>
+    <PublisherRef>PUB01</PublisherRef>
+    <PublishingDate>20250115</PublishingDate>
+    <PageCount>250</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2025-01-15">280.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB05-65850</RecordReference>
+    <ISBN13>9786175165850</ISBN13>
+    <Title>Шлях північного неба</Title>
+    <ContributorRef sequence="1" role="A01">AU039</ContributorRef>
+    <Subject category="Навчальна література">Підручники</Subject>
+    <PublisherRef>PUB05</PublisherRef>
+    <PublishingDate>20240516</PublishingDate>
+    <PageCount>116</PageCount>
+    <Format>60x84/16</Format>
+    <Binding>м'яка</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-05-16">220.00</Price>
+      <Price currency="UAH" valid_from="2025-02-01">240.00</Price>
+    </Prices>
+  </Product>
+  <Product>
+    <RecordReference>PUB02-03028</RecordReference>
+    <ISBN13>9786176103028</ISBN13>
+    <Title>Сни старого маяка</Title>
+    <ContributorRef sequence="1" role="A01">AU023</ContributorRef>
+    <Subject category="Навчальна література">Підручники</Subject>
+    <PublisherRef>PUB02</PublisherRef>
+    <PublishingDate>20240311</PublishingDate>
+    <PageCount>631</PageCount>
+    <Format>60x90/16</Format>
+    <Binding>тверда</Binding>
+    <Prices>
+      <Price currency="UAH" valid_from="2024-03-11">600.00</Price>
+    </Prices>
+  </Product>
+</ONIXMessage>
